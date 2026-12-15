@@ -110,6 +110,7 @@ venue IDs: **`docs/ticketmaster-plan.md`**.
 - [x] Royal Hospital Kilmainham (RHK) (currently 0 upcoming — seasonal)
 - [x] Iveagh Gardens
 - [x] Malahide Castle
+- [x] Fairview Park
 
 ---
 
