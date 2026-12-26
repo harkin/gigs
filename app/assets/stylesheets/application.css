@@ -163,4 +163,14 @@ a.row:hover .go{color:var(--accent)}
 .empty{padding:48px 0;text-align:center;color:var(--muted)}
 .empty button{background:none;border:0;color:var(--accent);cursor:pointer;font-weight:600}
 
+.site-foot{padding-block:16px 28px;font-size:13px;color:var(--top-muted);text-align:center}
+.site-foot a:hover{color:var(--top-ink);text-decoration:underline}
+
+.prose{padding-block:28px 32px}
+.prose h1{margin:0 0 16px;font-stretch:72%;font-weight:800;font-size:28px;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.prose p{margin:0 0 14px;max-width:60ch;line-height:1.6}
+.prose .back-link{margin-top:24px;margin-bottom:0}
+.prose .back-link a{color:var(--accent);font-weight:600}
+.prose .back-link a:hover{text-decoration:underline}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important}body::before{animation:none!important}}

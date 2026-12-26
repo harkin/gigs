@@ -7,4 +7,6 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   root "gigs#index"
+
+  get "privacy" => "pages#privacy", as: :privacy
 end
