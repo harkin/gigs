@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Dublin Gigs</title>
+    <title><%= content_for?(:title) ? "#{yield(:title)} · Dublin Gigs" : "Dublin Gigs" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <%= csrf_meta_tags %>
